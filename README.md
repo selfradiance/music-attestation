@@ -1,5 +1,7 @@
 # Music Attestation Manifest
 
+**Listen to Zion Skank Groove** · [Five instrumental reggae blues mixes](reggae-blues.md) · [Release data and chapter links](reggae-blues.json)
+
 This repo is a public wax seal for audio files. The audio file itself is not stored here. Instead, each manifest entry records the file hash, a signature, a public key id, and the date the seal was made.
 
 The idea is simple: if a later copy of the audio produces the same SHA-256 hash and the signature verifies with the public key, it matches the sealed bytes.
