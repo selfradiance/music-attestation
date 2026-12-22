@@ -1,5 +1,7 @@
 # Music Attestation Manifest
 
+**[Explore the full Zion Skank catalog](https://selfradiance.github.io/music-attestation/listen.html)** · [Instrumental mixes](https://selfradiance.github.io/music-attestation/groove.html) · [Albums and songs](https://selfradiance.github.io/music-attestation/roots.html) · [Music index (JSON)](https://selfradiance.github.io/music-attestation/zion-skank.json)
+
 **Listen to Zion Skank Groove** · [Five instrumental reggae blues mixes](reggae-blues.md) · [Release data and chapter links](reggae-blues.json)
 
 This repo is a public wax seal for audio files. The audio file itself is not stored here. Instead, each manifest entry records the file hash, a signature, a public key id, and the date the seal was made.
