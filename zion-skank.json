@@ -1,0 +1,2382 @@
+{
+  "artist": "Zion Skank",
+  "as_of": "2026-12-22",
+  "guide": "https://selfradiance.github.io/music-attestation/listen.html",
+  "channels": [
+    {
+      "name": "Zion Skank Groove",
+      "url": "https://www.youtube.com/@zionskankgroove",
+      "guide": "https://selfradiance.github.io/music-attestation/groove.html"
+    },
+    {
+      "name": "Zion Skank",
+      "url": "https://www.youtube.com/@zionskank",
+      "guide": "https://selfradiance.github.io/music-attestation/roots.html"
+    }
+  ],
+  "credit": "Music produced by Zion Skank using AI music generation",
+  "license": "All rights reserved",
+  "videos": [
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Psychedelic Blues Instrumental Mix | 39 Minutes of Electric Guitar & Dub | Zion Skank Groove",
+      "display_name": "Psychedelic Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=3B7AA3-KhEI",
+      "release_date": "2026-12-20",
+      "duration_seconds": 2347,
+      "sound": "Long bends and dub echo",
+      "chapters": [
+        {
+          "title": "Bend the Room",
+          "start_seconds": 0,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=0s"
+        },
+        {
+          "title": "Gold in the Wires",
+          "start_seconds": 205,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=205s"
+        },
+        {
+          "title": "Velvet Current",
+          "start_seconds": 373,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=373s"
+        },
+        {
+          "title": "Bend the Room (After Hours)",
+          "start_seconds": 555,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=555s"
+        },
+        {
+          "title": "The Glass Staircase",
+          "start_seconds": 770,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=770s"
+        },
+        {
+          "title": "Velvet Current (Blue Velvet Mix)",
+          "start_seconds": 979,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=979s"
+        },
+        {
+          "title": "Gold in the Wires (Amber Glow)",
+          "start_seconds": 1144,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1144s"
+        },
+        {
+          "title": "Three Notes Past Midnight",
+          "start_seconds": 1307,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1307s"
+        },
+        {
+          "title": "Slow Burn Circuit (Low Voltage)",
+          "start_seconds": 1520,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1520s"
+        },
+        {
+          "title": "The Glass Staircase (Downstairs Mix)",
+          "start_seconds": 1719,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1719s"
+        },
+        {
+          "title": "Three Notes Past Midnight (Last Call)",
+          "start_seconds": 1910,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1910s"
+        },
+        {
+          "title": "Slow Burn Circuit",
+          "start_seconds": 2129,
+          "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=2129s"
+        }
+      ]
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Deep Blues Instrumental Mix | 1 Hour Sweet Soulful Fusion | Zion Skank Groove",
+      "display_name": "Deep Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=m4QwB6HrzD4",
+      "release_date": "2026-09-09",
+      "duration_seconds": 3714,
+      "sound": "Soulful guitar and Hammond organ"
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Hard Blues Instrumental Mix | 32 Minutes Gritty Electric Guitar | Zion Skank Groove",
+      "display_name": "Hard Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=gCxukt6lnSY",
+      "release_date": "2026-08-28",
+      "duration_seconds": 1926,
+      "sound": "Gritty electric leads"
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Delta Blues Fusion | 1 Hour Blues Guitar And Harmonica Instrumental Mix | Zion Skank",
+      "display_name": "Delta Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=SSf6wfFMdXM",
+      "release_date": "2026-08-03",
+      "duration_seconds": 3698,
+      "sound": "Acoustic slide and harmonica"
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Electric Blues Instrumental Mix | 33 Minutes Swampy Dub Fusion | Zion Skank Groove",
+      "display_name": "Electric Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=OTxlwDc1lf0",
+      "release_date": "2026-07-21",
+      "duration_seconds": 1971,
+      "sound": "Swampy slide and tape delay"
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Southern Rock Instrumental Mix | 1 Hour Crying Slide Guitar Groove | Zion Skank",
+      "display_name": "Southern Rock · Slide Guitar",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=E8fBWJErm60",
+      "release_date": "2026-08-19",
+      "duration_seconds": 3706
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Rock Instrumental Mix | 1 Hour Dub Blues Vibes Loop | Zion Skank Groove",
+      "display_name": "Blues Rock",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=Rn9O5lYWsFA",
+      "release_date": "2026-06-22",
+      "duration_seconds": 3651
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Mix Loop – 1 Hour of Dub Blues Vibes | Zion Skank Groove",
+      "display_name": "Dub Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=6jrbZIFcGKQ",
+      "release_date": "2026-10-22",
+      "duration_seconds": 3609
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Fusion Blues Instrumental Mix | 1 Hour Dub Blues Vibes Loop | Zion Skank Groove",
+      "display_name": "Fusion Blues",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=Ixj3An286WA",
+      "release_date": "2026-09-13",
+      "duration_seconds": 3654
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Mix Loop – 1 Hour of Rasta Blues Vibes | Zion Skank Groove",
+      "display_name": "Rasta Blues · May",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=tzPjkP9QCAM",
+      "release_date": "2026-05-06",
+      "duration_seconds": 3645
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Loop – 1 Hour of Rasta Blues Vibes | Zion Skank Groove",
+      "display_name": "Rasta Blues · April 30",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=bWcN3lSKCkg",
+      "release_date": "2026-04-30",
+      "duration_seconds": 3679
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Loop – 25 Minutes of Rasta Blues Vibes | Zion Skank Groove",
+      "display_name": "Rasta Blues · April 23",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=qYOLQusJ8W0",
+      "release_date": "2026-04-23",
+      "duration_seconds": 1500
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Mix – 15 Minutes of Rasta Blues Vibes | Zion Skank Groove",
+      "display_name": "Rasta Blues · 15-minute set",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=X-yrsiUeRaU",
+      "release_date": "2026-04-03",
+      "duration_seconds": 941
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Loop – 18 Minutes of Rasta Blues Vibes | Zion Skank Groove",
+      "display_name": "Rasta Blues · 18-minute set",
+      "section": "Blues and slide guitar",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=KbP5ClHynik",
+      "release_date": "2026-03-24",
+      "duration_seconds": 1100
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Blues Instrumental Mix – 20 Minutes of Groove & Soul | Zion Skank Groove",
+      "display_name": "Blues · Groove and Soul",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=X7Uah1hKe4s",
+      "release_date": "2026-03-06",
+      "duration_seconds": 1179
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Groove Blues Instrumental Mix – 22 Minutes of Soulful Bass & Skank | Zion Skank Groove",
+      "display_name": "Groove Blues · Soulful Bass",
+      "section": "Blues and slide guitar",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=LgVK0HmYaR4",
+      "release_date": "2026-03-03",
+      "duration_seconds": 1295
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Newgrass Fusion Instrumental Mix | 29 Minute Front Porch Dub Groove | Zion Skank Groove",
+      "display_name": "Newgrass · Front Porch Dub",
+      "section": "Bluegrass and mountain strings",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=U_NR_K6SHJc",
+      "release_date": "2026-12-03",
+      "duration_seconds": 1769
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Appalachian Dub Reggae Instrumental Fusion Mix | Hour Dusty Bluegrass Roots Vibe | Zion Skank Groove",
+      "display_name": "Appalachian Dub",
+      "section": "Bluegrass and mountain strings",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=rVIYz95BzCE",
+      "release_date": "2026-08-23",
+      "duration_seconds": 3578
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Bluegrass Fusion Instrumental Mix 🎶 | Banjo Skank Loops & Deep Bass Sessions | Zion Skank",
+      "display_name": "Bluegrass · Banjo Skank",
+      "section": "Bluegrass and mountain strings",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=QN61pjUtOG8",
+      "release_date": "2026-07-02",
+      "duration_seconds": 3672
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Bluegrass Instrumental Mix Loop | 1 Hour of Dub Banjo Vibes | Zion Skank Groove",
+      "display_name": "Bluegrass · Dub Banjo",
+      "section": "Bluegrass and mountain strings",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=ij7lVkRFeSI",
+      "release_date": "2026-05-24",
+      "duration_seconds": 3716
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Gypsy Jazz Fusion Instrumental Single | Parisian Hot Club | 4K Special Edition | Zion Skank",
+      "display_name": "Gypsy Jazz · Parisian Hot Club Single",
+      "section": "Jazz, soul and acoustic swing",
+      "format": "single",
+      "youtube_url": "https://www.youtube.com/watch?v=zLn1RSQhzww",
+      "release_date": "2026-06-26",
+      "duration_seconds": 172
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Jazz Instrumental Mix | Soulful Dub Piano & Guitar Loop | Zion Skank Groove",
+      "display_name": "Jazz · Piano and Guitar",
+      "section": "Jazz, soul and acoustic swing",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=Rd-snW7edw8",
+      "release_date": "2026-05-31",
+      "duration_seconds": 3569
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Jazz Instrumental Mix | 1 Hour Dub Jazz Vibes Loop | Zion Skank Groove",
+      "display_name": "Jazz · Dub Jazz Vibes",
+      "section": "Jazz, soul and acoustic swing",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=0O_s8j6EE4E",
+      "release_date": "2026-05-20",
+      "duration_seconds": 3714
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Fusion Neo Soul Lofi Instrumental Mix | 1 Hour Chill Riddim Study Loop | Zion Skank Groove",
+      "display_name": "Neo Soul Lofi",
+      "section": "Jazz, soul and acoustic swing",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=GZrlYAi5lTs",
+      "release_date": "2026-07-12",
+      "duration_seconds": 3587
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Rock Instrumental Mix | NOLA | 1 Hour Syncopated Roots New Orleans Groove | Zion Skank",
+      "display_name": "Funk Rock · New Orleans (NOLA)",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=PXyVHDk9kFI",
+      "release_date": "2026-09-06",
+      "duration_seconds": 3733
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Funk Reggae Rock Instrumental Mix | 1 Hour Golden Organ Groove Loop | Zion Skank Groove",
+      "display_name": "Funk Reggae Rock · Golden Organ Groove",
+      "section": "Funk, organ and brass",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=OHiRUo0eo0w",
+      "release_date": "2026-09-20",
+      "duration_seconds": 3697
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Rock Fusion Instrumental Mix | 1 Hour Purple Lit Groove Session | Zion Skank",
+      "display_name": "Funk Rock · Purple Lit Groove",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=FQNp-dCyqfs",
+      "release_date": "2026-08-06",
+      "duration_seconds": 3582
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Instrumental Mix Loop | Trumpet Rhythm Rasta | Zion Skank Groove",
+      "display_name": "Trumpet Funk",
+      "section": "Funk, organ and brass",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=WuTFm3z_XVU",
+      "release_date": "2026-06-03",
+      "duration_seconds": 3693
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Groovy Funk Instrumental Mix | Bass Riddim Rasta | Zion Skank Groove",
+      "display_name": "Groovy Funk",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=gWRJ-zdkPoM",
+      "release_date": "2026-05-27",
+      "duration_seconds": 3695
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Instrumental Mix Loop | Bass Rhythm Rasta | Zion Skank Groove",
+      "display_name": "Funk · Bass Rhythm",
+      "section": "Funk, organ and brass",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=rCepAIGvZTc",
+      "release_date": "2026-05-13",
+      "duration_seconds": 3603
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Instrumental Groove | Bass & Rhythm | Zion Skank Groove",
+      "display_name": "Funk · Bass and Rhythm",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=OH304eZludI",
+      "release_date": "2026-04-10",
+      "duration_seconds": 1341
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Groove Loop | 19 Minutes of Skank & Bass | Zion Skank Groove",
+      "display_name": "Funk · Skank and Bass",
+      "section": "Funk, organ and brass",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=KyJWWRUryZk",
+      "release_date": "2026-03-20",
+      "duration_seconds": 1124
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Bass Groove – 26 Minutes of Rhythm & Skank | Zion Skank Groove",
+      "display_name": "Funk Bass · Rhythm and Skank",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=m3NEDt0dFJs",
+      "release_date": "2026-02-27",
+      "duration_seconds": 1311
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Instrumental Groove – 26 Minutes of Bass & Rhythm | Zion Skank Groove",
+      "display_name": "Funk · February",
+      "section": "Funk, organ and brass",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=RBTSYI1N-Fs",
+      "release_date": "2026-02-26",
+      "duration_seconds": 1597
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Ambient Dub Fusion Instrumental Mix | Deep Hypnotic One Drop Space Hour | Zion Skank Groove",
+      "display_name": "Ambient Dub",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=3hS-D0K2Bkk",
+      "release_date": "2026-11-12",
+      "duration_seconds": 3666
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae House Fusion Instrumental Mix | 2 Hour Deep Progressive Chill Loop | Zion Skank Groove",
+      "display_name": "Progressive House",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=qoCg7prsceE",
+      "release_date": "2026-12-17",
+      "duration_seconds": 7307
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Electro Funk | 35 Minute Hypnotic Dub Funk 80's Instrumental Mix | Zion Skank Groove",
+      "display_name": "Electro Funk",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=4aPjIjXMaxY",
+      "release_date": "2026-07-16",
+      "duration_seconds": 2119
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Zion Skank Groove: Reggae-Funk Dub Fusion 🎶 | Bass & Echo Groove Sessions | 34-Min Instrumental Mix",
+      "display_name": "Funk Dub · Bass and Echo",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=xjLi4SzgvL0",
+      "release_date": "2026-04-17",
+      "duration_seconds": 2033
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Dub Instrumental Mix | Deep Groove Bass Session | Zion Skank Groove",
+      "display_name": "Funk Dub · Deep Groove",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=bRK6oYNmsQQ",
+      "release_date": "2026-03-17",
+      "duration_seconds": 1156
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Funk Dub Instrumental Mix – Deep Bass Groove Session | Zion Skank Groove",
+      "display_name": "Funk Dub · Deep Bass",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=Vm0-MQkXgkM",
+      "release_date": "2026-03-14",
+      "duration_seconds": 1048
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Dub Funk Instrumental Mix | Bass Driven Groove Session | Zion Skank Groove",
+      "display_name": "Dub Funk · Bass Driven",
+      "section": "Dub, bass and electronic grooves",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=h6ItHkEsq2M",
+      "release_date": "2026-03-10",
+      "duration_seconds": 1003
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Roots Reggae G-Funk Instrumental Mix | 1 Hour Smooth Lazy Rock Groove | Zion Skank",
+      "display_name": "Roots G-Funk",
+      "section": "Hip hop, G-funk and percussion",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=VOSWmoXz72Y",
+      "release_date": "2026-11-05",
+      "duration_seconds": 3732
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Trap Drill Fusion Instrumental Mix | 1 Hour Heavyweight Sub Bass Dark Moody Loop | Zion Skank",
+      "display_name": "Trap Drill",
+      "section": "Hip hop, G-funk and percussion",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=1I1MAEh_CZY",
+      "release_date": "2026-08-09",
+      "duration_seconds": 3670
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Hip Hop Fusion | 1 Hour Heavy Bass One Drop Instrumental Mix | Zion Skank Groove",
+      "display_name": "Hip Hop · Heavy Bass",
+      "section": "Hip hop, G-funk and percussion",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=i_2RgP3lcfQ",
+      "release_date": "2026-06-29",
+      "duration_seconds": 3615
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Hand Drum Percussion Instrumental Mix | Melodic Nyabinghi Conga Fusion Loop | Zion Skank",
+      "display_name": "Hand Drum Percussion · Nyabinghi and Conga",
+      "section": "Hip hop, G-funk and percussion",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=FttM8lPgNbg",
+      "release_date": "2026-10-08",
+      "duration_seconds": 3661
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Roots Reggae Afrobeats Fusion Instrumental Mix | 1 Hour Sunny Tropical Groove | Zion Skank",
+      "display_name": "Afrobeats",
+      "section": "Hip hop, G-funk and percussion",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=s3pcI4K4stU",
+      "release_date": "2026-07-24",
+      "duration_seconds": 3575
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Meets Psychedelic Rock | 1 Hour Hypnotic Dub Psych Instrumental Mix | Zion Skank Groove",
+      "display_name": "Psychedelic Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=mI4x5j5kb00",
+      "release_date": "2026-09-16",
+      "duration_seconds": 3786
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Zion Skank Groove | Reggae Meets 60s Psychedelic Rock 🎸 | 60s Rock Guitar & Dub Rock Fusion",
+      "display_name": "60s Psychedelic Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=aEROUyoCZ1E",
+      "release_date": "2026-06-17",
+      "duration_seconds": 3687
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Meets Space Rock | 1 Hour Dub Cosmic Guitar | Atmospheric Rock Fusion | Zion Skank",
+      "display_name": "Space Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=ZNLYyREM0O4",
+      "release_date": "2026-09-02",
+      "duration_seconds": 3578
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Desert Rock Fusion | 1 Hour Dub Heavy Instrumental Groove Mix | Zion Skank Groove",
+      "display_name": "Desert Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=_Jj3XB1knDs",
+      "release_date": "2026-10-29",
+      "duration_seconds": 3541
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Jam Rock Instrumental Mix Loop | Reggae Fusion | Rasta Rhythm | Zion Skank Groove",
+      "display_name": "Jam Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=KMd9aPf-6Vc",
+      "release_date": "2026-12-10",
+      "duration_seconds": 3616
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Jam Band Fusion | Groovy One Drop Guitar Instrumental | 27 Minute Mix",
+      "display_name": "Jam Band",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=xgMtra71UuY",
+      "release_date": "2026-07-28",
+      "duration_seconds": 1640
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Didgeridoo Rock Instrumental Mix | 1 Hour Australian Outback Dub Session | Zion Skank Groove",
+      "display_name": "Didgeridoo Rock",
+      "section": "Psychedelic, desert and jam rock",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=411oHrY2EMc",
+      "release_date": "2026-09-23",
+      "duration_seconds": 3624
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "1980s New Wave Reggae Rock Fusion | Post Punk Dub Skank Single | Zion Skank Groove",
+      "display_name": "80s New Wave · Single",
+      "section": "Classic rock, surf and new wave",
+      "format": "single",
+      "youtube_url": "https://www.youtube.com/watch?v=ya7dDgHlwLs",
+      "release_date": "2026-07-05",
+      "duration_seconds": 91
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "1980s New Wave Reggae Rock Fusion | 1 Hour Eccentric Kinetic Post Punk Mix | Zion Skank Groove",
+      "display_name": "80s New Wave · Post Punk",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=XCqyTq1tJ1I",
+      "release_date": "2026-10-15",
+      "duration_seconds": 3646
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Garage Rock Fusion Instrumental Mix | 1 Hour 60s Vintage Rock Groove Loop | Zion Skank Groove",
+      "display_name": "Garage Rock",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=V8VhQz1Xxno",
+      "release_date": "2026-07-25",
+      "duration_seconds": 3716
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Surf Rock Instrumental Mix | 1 Hour Tropical Summer Heat Loop | Zion Skank Groove",
+      "display_name": "Surf Rock",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=mcIIwIaek48",
+      "release_date": "2026-07-15",
+      "duration_seconds": 3739
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Meets 70's Rock Instrumental Mix | 1 Hour Immersive Roots Rock Session | Zion Skank Groove",
+      "display_name": "70s Rock",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=fUJvCzxeAck",
+      "release_date": "2026-07-07",
+      "duration_seconds": 3752
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Classic Rock Reggae Pocket | Warm Groovy One Drop Instrumental | 18 Minute Mix",
+      "display_name": "Classic Rock Pocket",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=BXme4LMJZMc",
+      "release_date": "2026-07-19",
+      "duration_seconds": 1113
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Meets 80s Stadium Rock 🎸 | Rock Guitar Instrumental & Dub Rock Fusion | Zion Skank Groove",
+      "display_name": "80s Stadium Rock",
+      "section": "Classic rock, surf and new wave",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=Qo-neU_0AqM",
+      "release_date": "2026-07-01",
+      "duration_seconds": 3581
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Doom Rock Fusion | Heavy Riff One Drop Instrumental | 33 Minute Heavy Roots Mix | Zion Skank",
+      "display_name": "Doom Rock",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=iZh7a_6BmYQ",
+      "release_date": "2026-07-31",
+      "duration_seconds": 1974
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae 80s Hard Rock Instrumental Mix | 35 Minute Arena Guitar Dub Groove | Zion Skank Groove",
+      "display_name": "80s Hard Rock · Arena Guitar",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=bazcr86Y8os",
+      "release_date": "2026-11-17",
+      "duration_seconds": 2105
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Fusion Metal Instrumental Loop | 1 Hour Dub Metal Vibes Mix | Zion Skank Groove",
+      "display_name": "Fusion Metal",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=qj6oyKwU16k",
+      "release_date": "2026-11-26",
+      "duration_seconds": 3667
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Heavy Reggae Metal 🎸 1 Hour Dub Metal Fusion | Zion Skank Groove",
+      "display_name": "Heavy Reggae Metal",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=wOZ_CtwYrBE",
+      "release_date": "2026-05-29",
+      "duration_seconds": 3750
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "90s Grunge Rock Reggae Fusion Instrumental Mix | 1 Hour Gritty Alternative Dub | Zion Skank Groove",
+      "display_name": "90s Grunge Rock",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix",
+      "youtube_url": "https://www.youtube.com/watch?v=ffXzSH7h4zc",
+      "release_date": "2026-09-23",
+      "duration_seconds": 3686
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Grunge Fusion Instrumental Mix | 1 Hour Sludgy Dark Groove Loop | Zion Skank",
+      "display_name": "Grunge · Dark Groove",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=2_unmvkSe4c",
+      "release_date": "2026-08-26",
+      "duration_seconds": 3598
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Rock Fusion Instrumental Mix | High-Gain Guitar & Heavy Bass Loop | Zion Skank Groove",
+      "display_name": "High-Gain Guitar",
+      "section": "Heavy guitar, metal and grunge",
+      "format": "mix (loop)",
+      "youtube_url": "https://www.youtube.com/watch?v=zOD02OGfWc0",
+      "release_date": "2026-06-10",
+      "duration_seconds": 3767
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Meets Everything | Reggae Fusion | Funk, Jazz, Blues, Bluegrass, Metal, Rock | Zion Skank",
+      "display_name": "Reggae Meets Everything · Trailer",
+      "section": "Samplers and channel trailer",
+      "format": "trailer",
+      "youtube_url": "https://www.youtube.com/watch?v=jg72QCJB6rw",
+      "release_date": "2026-05-30",
+      "duration_seconds": 92
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank Groove",
+      "title": "Reggae Fusion Mixtape | 8 Singles Delta Blues to Hip Hop | Zion Skank Groove",
+      "display_name": "Eight Singles · Delta Blues to Hip Hop",
+      "section": "Samplers and channel trailer",
+      "format": "compilation",
+      "youtube_url": "https://www.youtube.com/watch?v=IvX_w1gU30A",
+      "release_date": "2026-08-16",
+      "duration_seconds": 1152
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Road To Irie Town",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=W81rTUtB6yE",
+      "duration_seconds": 218
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Leave a Little Light",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=gZ752DJyIvQ",
+      "duration_seconds": 378
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Lion Heart",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=OMeAiD88Rp4",
+      "duration_seconds": 409
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Freedom Dance",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=vVpoiTFKr7s",
+      "duration_seconds": 202
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Humble Is Jah Way",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=_NJNH_g68wE",
+      "duration_seconds": 418
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubby Dubby Sound Live (Alt Cut)",
+      "format": "live version",
+      "youtube_url": "https://www.youtube.com/watch?v=XS_o3lrITIE",
+      "duration_seconds": 320
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Mid-Atlantic Dub",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=UykSWA3ogT4",
+      "duration_seconds": 177
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubby Dubby Sound Live",
+      "format": "live version",
+      "youtube_url": "https://www.youtube.com/watch?v=ZQpgDLFDeDA",
+      "duration_seconds": 320
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Jah Guide",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=VvlshDM1z7c",
+      "duration_seconds": 458
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Enjoy Being",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=we3UKOqXdEA",
+      "approximate_minutes": 53
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "No Creation",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=nydsdSpO7Mw",
+      "duration_seconds": 222
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "No Commotion",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=egvntG_7xt4",
+      "duration_seconds": 412
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Skank Pon di Pavement",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=EQ831jrJExw",
+      "duration_seconds": 211
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Love One, Love All (Remix)",
+      "format": "remix",
+      "youtube_url": "https://www.youtube.com/watch?v=iDy8qRskpE0",
+      "duration_seconds": 328
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Sound System Intelligence (Slopcore Meets Reggae)",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=OOMjpa8QeZY",
+      "duration_seconds": 147
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "One Drop",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=xp_Af6abQeI",
+      "duration_seconds": 241
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rasta Soul",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=9v_65Ob4jfY",
+      "duration_seconds": 433
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Old Soul",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=LPtuC5iy-50",
+      "approximate_minutes": 51
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Jah Jah Blues",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=qA_g-JoA8RY",
+      "duration_seconds": 187
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Fear Not",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=OfM_haNOpDY",
+      "duration_seconds": 302
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Time Pass",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=5gKVQxdh9eU",
+      "duration_seconds": 352
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Shake It Loose (Live)",
+      "format": "live version",
+      "youtube_url": "https://www.youtube.com/watch?v=LPfU3dr9rn0",
+      "duration_seconds": 306
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "One Step",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=-aI15-aeeMw",
+      "duration_seconds": 294
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Ina Mi Chest",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=IKocuYs9qB4",
+      "duration_seconds": 345
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "No Worry",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=2BQHY3iFmtU",
+      "duration_seconds": 267
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Likkle Hands",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=hL5XPj12hHI",
+      "duration_seconds": 318
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Ital In Mi Step",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=ZOuOZ9s0qPw",
+      "duration_seconds": 282
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Sweet Jah",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=qFilsHPHhbQ",
+      "duration_seconds": 297
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Small Fire",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=l1AsxPr-6B4",
+      "duration_seconds": 317
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Old Soul",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=pDHUF2HPUa8",
+      "duration_seconds": 301
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Sunrise Skank",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=CITZRGh1EFM",
+      "duration_seconds": 216
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rise Up (Official Music Video)",
+      "format": "official music video",
+      "youtube_url": "https://www.youtube.com/watch?v=Iu_FSrmq7jI",
+      "duration_seconds": 385
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Shake It Loose",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=PXFd8X8HkOw",
+      "duration_seconds": 296
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "I And I",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=QAzseie3-fg",
+      "duration_seconds": 354
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rise Up (Single)",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=BpBAIo-MU3Y",
+      "duration_seconds": 385
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Ride The Riddim",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=lrpg9rLoTZk",
+      "duration_seconds": 233
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Keep On Groovin",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=SJuF0Wap_AA",
+      "duration_seconds": 250
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dust On Jah Road",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=qtnLWj5V8-o",
+      "duration_seconds": 286
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Jah No Sleep",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=v7bNyH3JiCc",
+      "duration_seconds": 218
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "All Who Wander, Not Lost",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=USn9KHmFPJo",
+      "duration_seconds": 325
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rastafari Living",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=NzHksIzx7zE",
+      "duration_seconds": 363
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Fire Still Burn",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=eA2wNXFlsoo",
+      "duration_seconds": 234
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Mystical Roots Vibration",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=aR3th3_gcV4",
+      "duration_seconds": 346
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rasta Blues",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=V2LXLssemNs",
+      "duration_seconds": 291
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Jah Light",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=-KKMU6zYyts",
+      "duration_seconds": 312
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubwise Wine",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=Ibc27BZdIWk",
+      "approximate_minutes": 51
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Sweet Sweet Mercy",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=cvp-BMG1Kuo",
+      "duration_seconds": 367
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "When the Dub Kicks In",
+      "format": "short video",
+      "youtube_url": "https://www.youtube.com/watch?v=jmwmEeX0Zzw",
+      "duration_seconds": 28
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Still Waters Rise",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=rWfshbgH8Oc",
+      "duration_seconds": 314
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Light Up The Morning",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=33Zq1qh6mrM",
+      "duration_seconds": 289
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "One Breath, One Love",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=Yitdznl6Hl0",
+      "duration_seconds": 324
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Da Skank Zone",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=C7tDI1euW1M",
+      "duration_seconds": 257
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Love One, Love All",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=dpdmiKGC0Oo",
+      "duration_seconds": 283
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubwise Wine",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=rQEOwhFx3xY",
+      "duration_seconds": 424
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Sweet Reggae Roll",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=eTMBNH9AZvY",
+      "duration_seconds": 235
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Lion Heart of I",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=fyD9tDVTp4o",
+      "duration_seconds": 279
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Deep Rasta Roots",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=FAuk5bic7Bw",
+      "approximate_minutes": 53
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Skankdown Street Live",
+      "format": "live version",
+      "youtube_url": "https://www.youtube.com/watch?v=WRUo2FMfEwc",
+      "duration_seconds": 297
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Peace Inna Di Land",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=tV7vM5czWRY",
+      "duration_seconds": 251
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "One Beat, One Heart, One Song",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=1UuC2tdnhZM",
+      "duration_seconds": 230
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Selassie Lives",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=srHDbOjFeOM",
+      "duration_seconds": 251
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "One Drop Beat",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=URCJbDm218w",
+      "approximate_minutes": 4
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubby Dubby Sound",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=IdEJSvXecPQ",
+      "approximate_minutes": 5
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Dubstep Style",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=1N-k6zQSE4I",
+      "approximate_minutes": 57
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Way to Zion Land",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=JaMoemgtgzc",
+      "duration_seconds": 277
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Skank, Skank, Skank",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=wWsLbI4_K-8",
+      "approximate_minutes": 49
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Irie Vibes",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=q1xjzC0xuvE",
+      "duration_seconds": 207
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Roots Reggae Riddim",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=OfPQKxAZJBw",
+      "approximate_minutes": 49
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Roots Reggae Riddim",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=pjUzOYd2Yo0",
+      "duration_seconds": 237
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rootsman Style",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=MgtSILj6VaQ",
+      "approximate_minutes": 45
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Rootsman Style",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=6JsnYC3wU4o",
+      "duration_seconds": 264
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Morning Skank Revival",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=ixwhtDQFr-s",
+      "approximate_minutes": 42
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Coral Road Jubilee",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=6SreyKCiCr4",
+      "duration_seconds": 210
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Morning Skank Revival",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=LFxC14Pd7zk",
+      "duration_seconds": 238
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Way To Zion Land",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=JX17IGiU3C0",
+      "approximate_minutes": 42
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Skankdown Street",
+      "format": "album",
+      "youtube_url": "https://www.youtube.com/watch?v=8Ge1lrS6-6s",
+      "approximate_minutes": 44
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Fire On Jah Mountain",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=C4lT5wXtJIk",
+      "duration_seconds": 255
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Box Of Rainbows",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=KZQCOZv1ywg",
+      "duration_seconds": 250
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Uncle Jah's Band",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=glMESa66v_M",
+      "duration_seconds": 233
+    },
+    {
+      "artist": "Zion Skank",
+      "channel": "Zion Skank",
+      "title": "Skankdown Street",
+      "format": "song or video",
+      "youtube_url": "https://www.youtube.com/watch?v=4ZCsgp_qdB4",
+      "duration_seconds": 251
+    }
+  ],
+  "recording_catalog": "https://selfradiance.github.io/music-attestation/catalog.json",
+  "recording_note": "Published recording records overlap with videos. A seal verifies file bytes only. Recorded seal dates are separate from release dates.",
+  "recordings": [
+    {
+      "id": "zs-001",
+      "title": "Reggae Bluegrass Fusion Instrumental Mix 🎶 | Banjo Skank Loops & Deep Bass Sessions | Zion Skank",
+      "genre": [
+        "bluegrass",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "2465d8d5668e917397f11352cea3b03c8b64dbcc347e04631cea3b8d92c63481",
+      "sealed_date": "2026-07-02T17:27:54.989Z"
+    },
+    {
+      "id": "zs-002",
+      "title": "Reggae Meets 70's Rock Instrumental Mix | 1 Hour Immersive Roots Rock Session | Zion Skank Groove",
+      "genre": [
+        "roots rock",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "3a9836af009495d12d10489844ffd29df2179657e10b98890d5c353bc9e82ecd",
+      "sealed_date": "2026-07-02T18:33:48.322Z"
+    },
+    {
+      "id": "zs-003",
+      "title": "Reggae Fusion Metal Instrumental Loop | 1 Hour Dub Metal Vibes Mix | Zion Skank Groove",
+      "genre": [
+        "dub",
+        "metal",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "e96599ad91343e9a980a5131fe4facac0464c58b41c51864dc23b1e24562666b",
+      "sealed_date": "2026-07-02T18:53:14.442Z"
+    },
+    {
+      "id": "zs-004",
+      "title": "Reggae Fusion Jazz Instrumental Mix Tape | 1 Hour Dub Jazz Piano Vibes Loop | Zion Skank",
+      "genre": [
+        "dub",
+        "jazz",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "f30a8cdba85a1834e06a211976389835f5b0b1d8bfc761bf8bbe28245618dd69",
+      "sealed_date": "2026-07-02T18:56:35.174Z"
+    },
+    {
+      "id": "zs-005",
+      "title": "Reggae Jam Rock Instrumental Mix Loop | Reggae Fusion | Rasta Rhythm | Zion Skank Groove",
+      "genre": [
+        "jam rock",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "b601b44513cc258a243eb0b1731174287a273b061dae99e6e334cec8ad82ea07",
+      "sealed_date": "2026-07-02T19:33:14.520Z"
+    },
+    {
+      "id": "zs-006",
+      "title": "Reggae House Fusion Instrumental Mix | 2 Hour Deep Progressive Chill Loop | Zion Skank Groove",
+      "genre": [
+        "house",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "ed2270d66e66ed4abc858312b08f56dc3a39e4b5c90e9f40c042a3dfeaecd380",
+      "sealed_date": "2026-07-02T19:34:49.099Z"
+    },
+    {
+      "id": "zs-007",
+      "title": "Vintage Fuzz Reggae Fusion Instrumental Mix | 1 Hour 60s Garage Rock Groove Loop | Zion Skank Groove",
+      "genre": [
+        "garage rock",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "3cc16891cae835ff920e21129d80cb4fe7b811ec2cb08f4e3b8282b652289b68",
+      "sealed_date": "2026-07-02T19:36:12.152Z"
+    },
+    {
+      "id": "zs-008",
+      "title": "Classical Bach Reggae Fusion Instrumental Mix | Baroque Counterpoint Dub Loop | Zion Skank Groove",
+      "genre": [
+        "classical",
+        "baroque",
+        "dub",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "400a9cde93106b50873ce2e7062764daca231aa2205882c36025382c33016834",
+      "sealed_date": "2026-07-02T19:38:53.578Z"
+    },
+    {
+      "id": "zs-009",
+      "title": "Reggae Grunge Fusion Instrumental Mix | 1 Hour Sludgy Dark Groove Loop | Zion Skank",
+      "genre": [
+        "grunge",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "96a987d55d00287101aa34e4276d3cfc12f9204fefa7117886ebd0f43ae0f0eb",
+      "sealed_date": "2026-07-02T19:39:59.716Z"
+    },
+    {
+      "id": "zs-010",
+      "title": "Reggae Trap Drill Fusion Instrumental Mix | 1 Hour Heavyweight Sub Bass Dark Moody Loop | Zion Skank",
+      "genre": [
+        "trap",
+        "drill",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "2963f0e4b08f7f27dea6c4587e51352a059bc0853e9446fb65fef3a024712199",
+      "sealed_date": "2026-07-02T19:41:01.764Z"
+    },
+    {
+      "id": "zs-011",
+      "title": "Reggae Funk Rock Fusion Instrumental Mix | 1 Hour Purple Lit Groove Session | Zion Skank",
+      "genre": [
+        "funk",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "1fcb1e34ccf01953e67686d37cec9c75a11c0461f2bddd2dddf904a552bf2c7b",
+      "sealed_date": "2026-07-02T19:42:31.094Z"
+    },
+    {
+      "id": "zs-012",
+      "title": "Reggae Fusion Neo Soul Lofi Instrumental Mix | 1 Hour Chill Riddim Study Loop | Zion Skank Groove",
+      "genre": [
+        "neo soul",
+        "lofi",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "f162682f5474e8dc202c3a526ed7fdb82d1c9f7b93b06d3673fdb4ac96c309fd",
+      "sealed_date": "2026-07-02T19:43:37.909Z"
+    },
+    {
+      "id": "zs-013",
+      "title": "Reggae Desert Rock Fusion | 1 Hour Dub Heavy Instrumental Groove Mix | Zion Skank Groove",
+      "genre": [
+        "desert rock",
+        "dub",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "bb52b5f6bf593faf55b8567a421a81ec9db23e6a88217ee1d798578a9d044eaa",
+      "sealed_date": "2026-07-02T19:44:40.426Z"
+    },
+    {
+      "id": "zs-014",
+      "title": "Appalachian Dub Reggae Instrumental Fusion Mix | Hour Dusty Bluegrass Roots Vibe | Zion Skank Groove",
+      "genre": [
+        "bluegrass",
+        "appalachian",
+        "dub",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "97675d12b535164e0e92e8b72b6a0c206e78daec94e3626dbbb16bde097b33a6",
+      "sealed_date": "2026-07-02T19:46:16.011Z"
+    },
+    {
+      "id": "zs-015",
+      "title": "Reggae Gypsy Jazz Instrumental Fusion Mix | 1 Hour Acoustic Hot Club Guitar One Drop | Zion Skank",
+      "genre": [
+        "gypsy jazz",
+        "jazz",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "acb5b41d8aeba7a63dfe2ceea69fd8428c9211f44b2681436f938e9b21c1c9f6",
+      "sealed_date": "2026-07-02T19:49:23.017Z"
+    },
+    {
+      "id": "zs-016",
+      "title": "Reggae Fusion Hip Hop Boom Bap Instrumental 1 Hour Mix | Urban Roots Groove | Zion Skank",
+      "genre": [
+        "hip hop",
+        "boom bap",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "c3dafdcc944ce13d2d5058b6efbc098a5c9403dba4f4bdbd965dad46c6aa2e59",
+      "sealed_date": "2026-07-02T19:51:09.465Z"
+    },
+    {
+      "id": "zs-017",
+      "title": "Reggae Fusion Cool Jazz Trumpet | 1 Hour Muted Horn Fusion Instrumental Mix | Zion Skank Groove",
+      "genre": [
+        "cool jazz",
+        "jazz",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "9e089af5b94a7480cab62e3beddfb321842846078075a8cd27970ae54c63cb8d",
+      "sealed_date": "2026-07-02T19:52:49.193Z"
+    },
+    {
+      "id": "zs-018",
+      "title": "Delta Blues Reggae Fusion | 1 Hour Blues Guitar And Harmonica Instrumental Mix | Zion Skank",
+      "genre": [
+        "delta blues",
+        "blues",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "a67aff25f63cb85d220427c1bcbd761a23be685b2c6964253432dfa600588dc3",
+      "sealed_date": "2026-07-02T19:54:16.691Z"
+    },
+    {
+      "id": "zs-019",
+      "title": "Post Punk Revival Reggae Rock Fusion Instrumental Mix | Angular Modern Indie Rock Dub | Zion Skank",
+      "genre": [
+        "post punk",
+        "dub",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "a52cdee61504dd2508bf53122ca425631bd9c9eac79862098eb752079f5a1136",
+      "sealed_date": "2026-07-02T19:55:27.514Z"
+    },
+    {
+      "id": "zs-020",
+      "title": "Reggae Rock Fusion Instrumental Mix | High-Gain Guitar & Heavy Bass Loop | Zion Skank Groove",
+      "genre": [
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "632821c1ecbadea8bd70d6e1b84c5f7bc01411a0b006984d1aa37869749c8e2d",
+      "sealed_date": "2026-07-02T19:56:46.893Z"
+    },
+    {
+      "id": "zs-021",
+      "title": "Reggae Ambient Dub Fusion Instrumental Mix | Deep Hypnotic One Drop Space Hour | Zion Skank Groove",
+      "genre": [
+        "ambient dub",
+        "dub",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "5bd96222bc761ef1c83f8e9306e128efd5fc78230a10d6daa32ad81b3796dfb2",
+      "sealed_date": "2026-07-02T19:58:24.039Z"
+    },
+    {
+      "id": "zs-022",
+      "title": "Reggae Meets Space Rock | 1 Hour Dub Cosmic Guitar | Atmospheric Rock Fusion | Zion Skank",
+      "genre": [
+        "space rock",
+        "dub",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "73cc9fd55567157c87504d17f0ab8bdb1fde18070bbc53dd5189509183f3ec1a",
+      "sealed_date": "2026-07-02T19:59:42.333Z"
+    },
+    {
+      "id": "zs-023",
+      "title": "90s Grunge Rock Reggae Fusion Instrumental Mix | 1 Hour Gritty Alternative Dub | Zion Skank Groove",
+      "genre": [
+        "dub",
+        "grunge",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "371320d758ead17cefa35402aa44fe9e889006005cdf55c5c44df55559f1c14c",
+      "sealed_date": "2026-07-02T20:01:33.009Z"
+    },
+    {
+      "id": "zs-024",
+      "title": "Reggae Delta Blues Fusion Instrumental | Single | Blues Guitar Harmonica Groove | Zion Skank",
+      "genre": [
+        "delta blues",
+        "blues",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "6749421b75f44ab8d1305a9ceefde255dc2a2cd597fd014a83040cffb86de21e",
+      "sealed_date": "2026-07-02T20:02:57.788Z"
+    },
+    {
+      "id": "zs-025",
+      "title": "Reggae Hip Hop Instrumental Fusion | Single | Heavy Bass One Drop Groove | Zion Skank | Dance Moves",
+      "genre": [
+        "hip hop",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "310a91d4704b13513497f01e352e8a09d678845d7b755642628b2e1f1b492721",
+      "sealed_date": "2026-07-02T20:04:28.727Z"
+    },
+    {
+      "id": "zs-026",
+      "title": "Reggae Spaghetti Western Fusion  | 1 Hour Desert Noir Instrumental Mix | Zion Skank Groove",
+      "genre": [
+        "spaghetti western",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "3abb036bea8f2046719e2b271a8b328505393ed1fed60bbf80b77f5f083449c2",
+      "sealed_date": "2026-07-02T20:05:31.392Z"
+    },
+    {
+      "id": "zs-027",
+      "title": "Reggae Cool Jazz Trumpet | Muted Horn Fusion Instrumental | Single Edition | Zion Skank",
+      "genre": [
+        "cool jazz",
+        "jazz",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "9d4be6242dd3d3e0f31c9b421221ebcdba4524ceb0ec64ef487b96c3e38c7da6",
+      "sealed_date": "2026-07-02T20:06:30.663Z"
+    },
+    {
+      "id": "zs-028",
+      "title": "Reggae Spaghetti Western Fusion Single | Country Desert Noir Instrumental | Zion Skank",
+      "genre": [
+        "spaghetti western",
+        "country",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "9d87b9b096efc622b553f623f7f3eacc489f5c966fee31d31ceb313621cf39a8",
+      "sealed_date": "2026-07-02T20:07:53.883Z"
+    },
+    {
+      "id": "zs-029",
+      "title": "Reggae Trap Drill Fusion Instrumental | Single | Heavy Deep Sub Bass Bass line | Zion Skank Groove",
+      "genre": [
+        "trap",
+        "drill",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "2acb11ca00f1e79c7b96e09ae80ab0f6e805b278aa5b5f579143e42d02d2aef4",
+      "sealed_date": "2026-07-02T20:09:06.900Z"
+    },
+    {
+      "id": "zs-030",
+      "title": "Reggae Hip Hop Fusion Instrumental Single | Urban Deep Bass | Zion Skank 4K",
+      "genre": [
+        "hip hop",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "55286a20ab5baaf5942043b681bd8f5b474f3e5c460c0a5787aaaae3ae9e4552",
+      "sealed_date": "2026-07-02T20:10:01.597Z"
+    },
+    {
+      "id": "zs-031",
+      "title": "Post Punk Revival Reggae Rock Instrumental Single | Angular Modern Indie Rock Dub | Zion Skank",
+      "genre": [
+        "post punk",
+        "dub",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "de9fdef6c0eebcc42946ef9c97e55ed8646e1f07c0c1e4ed05552443bb9bb7b0",
+      "sealed_date": "2026-07-02T20:11:08.893Z"
+    },
+    {
+      "id": "zs-032",
+      "title": "1980s New Wave Reggae Rock Fusion | 1 Hour Eccentric Kinetic Post Punk Mix | Zion Skank Groove",
+      "genre": [
+        "new wave",
+        "post punk",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "e84a2f6ee3e0cd1dfdf94e089e5aba204ee8d58db8708994cd16496bda362b86",
+      "sealed_date": "2026-07-04T18:25:16.185Z"
+    },
+    {
+      "id": "zs-033",
+      "title": "1980s New Wave Reggae Rock Fusion | Post Punk Dub Skank Single | Zion Skank Groove",
+      "genre": [
+        "new wave",
+        "post punk",
+        "dub",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "32d4849f254af86ea8bd08220f3c0704f1d793b79d1636a2872757be6db49ced",
+      "sealed_date": "2026-07-04T18:26:53.250Z"
+    },
+    {
+      "id": "zs-034",
+      "title": "Reggae Funk Rock Instrumental Mix | NOLA | 1 Hour Syncopated Roots And New Orleans Groove | Zion Skank",
+      "genre": [
+        "new orleans",
+        "funk rock",
+        "nola",
+        "funk",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "0c10ce30756fd04c2377dc22890921d40668690aab894eb6ef1eaa94858f91f2",
+      "sealed_date": "2026-07-06T16:48:31.089Z"
+    },
+    {
+      "id": "zs-035",
+      "title": "Reggae Hand-Drum Percussion Instrumental Mix | Melodic Nyabinghi Conga Fusion Loop | Zion Skank Groove",
+      "genre": [
+        "hand-drum",
+        "percussion",
+        "nyabinghi",
+        "conga",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "6b4adeab2d823e3c5aa4589ae091ea6440b37a7c18436c2c7f5fe9cc1407eec6",
+      "sealed_date": "2026-07-06T21:25:10.351Z"
+    },
+    {
+      "id": "zs-036",
+      "title": "Reggae Rock Didgeridoo Instrumental Mix | 1 Hour Australian Outback Dub Session | Zion Skank Groove",
+      "genre": [
+        "didgeridoo",
+        "australian outback",
+        "dub",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "0b8d5b5888dddb6686a514309365b6f1473402b83d7da14423cec6dd1a86d6bc",
+      "sealed_date": "2026-07-07T16:39:12.399Z"
+    },
+    {
+      "id": "zs-037",
+      "title": "Roots Reggae G-Funk Instrumental Mix | 1 Hour Smooth Lazy Rock Groove | Zion Skank",
+      "genre": [
+        "roots reggae",
+        "g-funk",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "d762e18ce03796b195475cd3d74ee2746ba67f2aaa75ebc099a32f389edea262",
+      "sealed_date": "2026-07-08T14:54:55.878Z"
+    },
+    {
+      "id": "zs-038",
+      "title": "Swampy Hammond Reggae Rock Instrumental Mix | 1 Hour Golden Organ Groove Loop | Zion Skank Groove",
+      "genre": [
+        "hammond organ",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "5170e8553aacf2e83d1730475dff99632b7b6cedc8d17aa1c3f60fe7b1dd2a13",
+      "sealed_date": "2026-07-08T20:40:31.040Z"
+    },
+    {
+      "id": "zs-039",
+      "title": "Reggae Southern Rock Instrumental Mix | 1 Hour Crying Slide Guitar Groove | Zion Skank",
+      "genre": [
+        "southern rock",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "94fc64d8bbe2e5be31fcd5899ff26a1318c99d7a19b6eee6f37fd56673b2dd4a",
+      "sealed_date": "2026-07-09T16:55:00.542Z"
+    },
+    {
+      "id": "zs-040",
+      "title": "Reggae Glam Rock Instrumental Mix | 1 Hour Deep Dub Theatrical Loop | Zion Skank Groove",
+      "genre": [
+        "glam rock",
+        "dub",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "0e3191c3b98918b9e96a9cbc89e2ac37714cc98576c792d87dac7e81897e6dc4",
+      "sealed_date": "2026-07-13T16:02:21.935Z"
+    },
+    {
+      "id": "zs-041",
+      "title": "Deep Dub Reggae Krautrock Instrumental Mix | 1 Hour Hypnotic Ancient Futuristic Motorik | Zion Skank",
+      "genre": [
+        "krautrock",
+        "motorik",
+        "dub",
+        "reggae"
+      ],
+      "sha256": "82cb83ba797041a85ce9c7366f1e3477526f3edeaee393a0fed704dbc6648eaf",
+      "sealed_date": "2026-07-14T14:49:04.713Z"
+    },
+    {
+      "id": "zs-042",
+      "title": "Reggae Math Rock Instrumental Mix | 1 Hour Cerebral One-Drop Fusion Loop | Zion Skank Groove",
+      "genre": [
+        "math rock",
+        "rock",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "d2ce2340ffd2555ea8ca217a31ad0a7e457464e6d18b4cb3f75c976217778a01",
+      "sealed_date": "2026-07-14T23:15:38.698Z"
+    },
+    {
+      "id": "zs-043",
+      "title": "British Invasion Mod Rock Meets Roots Reggae | 1 Hour Groovy Instrumental Mix | Zion Skank Groove",
+      "genre": [
+        "british invasion",
+        "mod rock",
+        "roots reggae",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "980787c54df1402d894b4e3e4557d82792fb422393492daf77bfe2d98d2b21c5",
+      "sealed_date": "2026-07-15T16:44:54.032Z"
+    },
+    {
+      "id": "zs-044",
+      "title": "Reggae Meets Psychedelic Rock | 1 Hour Hypnotic Dub-Psych Instrumental Mix | Zion Skank Groove",
+      "genre": [
+        "dub",
+        "rock",
+        "reggae"
+      ],
+      "sha256": "3ecb5626e928f1a796ff634377cc646244a862727b4662cf3f64075d482025e4",
+      "sealed_date": "2026-07-15T18:23:01.567Z"
+    },
+    {
+      "id": "zs-045",
+      "title": "Reggae Electro Funk  | 35 Minute Hypnotic Dub-Funk 80's Instrumental Mix | Zion Skank Groove",
+      "genre": [
+        "funk",
+        "dub",
+        "reggae"
+      ],
+      "sha256": "fdd1e3b0e50035912f705203f179d38b91330badc53e114f1e1c478bc46b47b5",
+      "sealed_date": "2026-07-16T13:52:39.800Z"
+    },
+    {
+      "id": "zs-046",
+      "title": "Dread Doom Reggae Fusion | Heavy Riff One Drop Instrumental | 35 Minute Heavy Roots Mix | Zion Skank",
+      "genre": [
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "c8952eb5dd24c1b3c41d049b0855a05d8a044d49c0e6e0b35dee8eec31e80a4c",
+      "sealed_date": "2026-07-16T19:08:50.478Z"
+    },
+    {
+      "id": "zs-047",
+      "title": "Heavy Psych Dub | Temple Ritual One-Drop | 32 Minute Dread Doom Mix",
+      "genre": [
+        "dub",
+        "reggae"
+      ],
+      "sha256": "d6f239dfcf6b96474e498f64ce8df4969dd56fbac80217fe696e5c166e415cb5",
+      "sealed_date": "2026-07-17T14:44:43.081Z"
+    },
+    {
+      "id": "zs-048",
+      "title": "Reggae Jam Band Fusion | Groovy One-Drop Guitar Instrumental | 27 Minute Mix",
+      "genre": [
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "f7e7e38f1244a7789f449ba61e8805740e3483b8e38b90c83454f41fac54b10f",
+      "sealed_date": "2026-07-17T18:53:34.173Z"
+    },
+    {
+      "id": "zs-049",
+      "title": "Classic Rock  Reggae Pocket | Warm Groovy One-Drop Instrumental | 18 Minute Mix",
+      "genre": [
+        "rock",
+        "reggae"
+      ],
+      "sha256": "3f5b35e1348dbb9364e945f7889dc62a03ae2a9b506110b3a2856d8f1d6cffbe",
+      "sealed_date": "2026-07-18T20:14:43.819Z"
+    },
+    {
+      "id": "zs-050",
+      "title": "Reggae Electric Blues Instrumental Mix | 33 Minutes Swampy Dub Fusion | Zion Skank Groove",
+      "genre": [
+        "blues",
+        "dub",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "4259338da499ab0dade857944e63e3621ca33eb3f81b532e830567e9ed3a9195",
+      "sealed_date": "2026-07-20T15:23:32.664Z"
+    },
+    {
+      "id": "zs-051",
+      "title": "Reggae Deep Blues Instrumental Mix | 33 Minutes Sweet Soulful Fusion | Zion Skank Groove",
+      "genre": [
+        "blues",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "6bfa9da1537dc8d02c4cdbf17f6ee1b9fe2616625d1510ffbb4501cd2bc65c5c",
+      "sealed_date": "2026-07-20T18:22:46.154Z"
+    },
+    {
+      "id": "zs-052",
+      "title": "Reggae Hip-Hop Skank Mix | 30 Minutes Dark Dub Cinematic Fusion | Zion Skank Groove",
+      "genre": [
+        "hip hop",
+        "dub",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "efb175e06c0fe562963afdbd4f7932326173803f644c4a129b62c725ce110022",
+      "sealed_date": "2026-07-20T20:55:32.932Z"
+    },
+    {
+      "id": "zs-053",
+      "title": "Roots Reggae Afrobeats Fusion Instrumental Mix | 1 Hour Sunny Tropical Groove | Zion Skank",
+      "genre": [
+        "roots reggae",
+        "fusion",
+        "reggae"
+      ],
+      "sha256": "32a6028d54b92037d8919eae3232cbe01dfb58e6503b354eb60ed21ebb31d8c9",
+      "sealed_date": "2026-07-21T16:43:01.927Z"
+    },
+    {
+      "id": "zs-054",
+      "title": "Rise Up",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "05613f9e8ad45468120ff372ef14808f2cb0c708d600cfb69db94401fb40c8aa",
+      "sealed_date": "2026-08-27T15:42:15.117Z",
+      "youtube_url": "https://youtu.be/BpBAIo-MU3Y"
+    },
+    {
+      "id": "zs-055",
+      "title": "Shake It Loose",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "373f4ecb6150633ad8921f457d30b465f40c6f68d9fcdfe0628f01de7a31ac70",
+      "sealed_date": "2026-08-27T15:43:48.547Z"
+    },
+    {
+      "id": "zs-056",
+      "title": "Pass It On",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "d5e558fba3e3a7609038f567521457fac741149e0410c193cb888799cad0ef2b",
+      "sealed_date": "2026-08-27T15:44:27.687Z"
+    },
+    {
+      "id": "zs-057",
+      "title": "Room To Roam",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "7313abdadf652d383e7d1573725651081536f981590bb790034dfe348bf4b145",
+      "sealed_date": "2026-08-27T15:44:54.562Z"
+    },
+    {
+      "id": "zs-058",
+      "title": "Peace Up",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "4abd450381cb8ba596b0bbdb0800e01d4848f564c4bcfd55497149907a3c52b8",
+      "sealed_date": "2026-08-27T15:45:21.002Z"
+    },
+    {
+      "id": "zs-059",
+      "title": "I And I",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "2d850141f60021e7b2b3f64a619f4ea289553952944dc3a271eff2531de5b7ea",
+      "sealed_date": "2026-09-01T23:09:34.104Z"
+    },
+    {
+      "id": "zs-060",
+      "title": "What Is",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "0c8504b9daeb7a0883184c399f20865dfe6352445418767d3e0f305a6df8ad01",
+      "sealed_date": "2026-09-01T23:11:27.168Z"
+    },
+    {
+      "id": "zs-061",
+      "title": "Let Go",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "377831152351c785dedfb06afa38cae39989771fe451bb5883a0801d83236015",
+      "sealed_date": "2026-09-01T23:11:50.249Z"
+    },
+    {
+      "id": "zs-062",
+      "title": "Enjoy Being",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "4dff168ff7714f03b50a9aaf29653dde395df427e3aeafd979a15214e4fe4c12",
+      "sealed_date": "2026-09-01T23:12:11.970Z"
+    },
+    {
+      "id": "zs-063",
+      "title": "Because You Are",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "b1a56bce32a49ee38ff75cb591c53f786a8efa28f725b266cb32a265740d288d",
+      "sealed_date": "2026-09-08T01:42:53.943Z"
+    },
+    {
+      "id": "zs-064",
+      "title": "Old Soul",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "32ac6a9f9f56148e8b87f39cdded4b8c425381905dc9e3bf6c6549b908765d6d",
+      "sealed_date": "2026-09-15T18:59:57.714Z"
+    },
+    {
+      "id": "zs-065",
+      "title": "Small Fire",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "94f858fcd0caff200b71d25dddfd57b0496c48dfb4c41fc2e0c10c7db4721353",
+      "sealed_date": "2026-09-15T19:00:13.971Z"
+    },
+    {
+      "id": "zs-066",
+      "title": "Sweet Jah",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "ac18cb1a501aaffcd96f4bb3c535dc27ee3c13a24f4f5270a6b92b244cd756b7",
+      "sealed_date": "2026-09-15T19:00:30.686Z"
+    },
+    {
+      "id": "zs-067",
+      "title": "Ital In Mi Step",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "74ac670e86e59bddf604ee0003e3bedb39bd2042da3bd1b7df3d8db771bddcec",
+      "sealed_date": "2026-09-15T19:00:48.952Z"
+    },
+    {
+      "id": "zs-068",
+      "title": "Likkle Hands",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "7357845a96199ac4504340986784cca24428571fba7c58ab4d8e26c7e154bd42",
+      "sealed_date": "2026-09-15T19:01:05.623Z"
+    },
+    {
+      "id": "zs-069",
+      "title": "No Worry",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "15bca5620c7d3c726454a06d065d864dbc204412340a7832112a7dd31515b68c",
+      "sealed_date": "2026-09-15T19:01:23.980Z"
+    },
+    {
+      "id": "zs-070",
+      "title": "Ina Mi Chest",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "e1b89552591289bea0a3d72ca9a1e2860abe6f2f375c82e3c61288e2551c7c88",
+      "sealed_date": "2026-09-15T19:01:52.267Z"
+    },
+    {
+      "id": "zs-071",
+      "title": "One Step",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "768cda9a1f024b93a43b5c188a782e18e64d6d05afb36f10c90809572e3d65ac",
+      "sealed_date": "2026-09-15T19:02:08.994Z"
+    },
+    {
+      "id": "zs-072",
+      "title": "Time Pass",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "5dc9f7a4e328a0e6769cc2548feb6be1f31dbc033569b9c246cafdfd9b6352ee",
+      "sealed_date": "2026-09-15T19:02:23.156Z"
+    },
+    {
+      "id": "zs-073",
+      "title": "Fear Not",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "0fa86cfbed22e6b487673202d3855f4ebb214b47668eab04d1e505453bedade2",
+      "sealed_date": "2026-09-15T19:02:37.826Z"
+    },
+    {
+      "id": "zs-074",
+      "title": "Rasta Soul",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "87fa10cd06876e2e4775aba806fc056bcb42e6f0f90d311b949b080d775b05c5",
+      "sealed_date": "2026-09-18T20:06:29.608Z"
+    },
+    {
+      "id": "zs-075",
+      "title": "Love One, Love All (Rasta Soul Album Version)",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "0928aa6510e20159049f2f871e0dec5ab7eb207ad047b8f1f418e4ff84200702",
+      "sealed_date": "2026-09-18T20:07:51.386Z"
+    },
+    {
+      "id": "zs-076",
+      "title": "No Commotion",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "9174c0b83853de0a81141b5e5c6a3344eae0ef74df2406ec5309c662e053afb5",
+      "sealed_date": "2026-09-18T20:08:08.583Z"
+    },
+    {
+      "id": "zs-077",
+      "title": "Leave A Little Light",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "3119cc0bd5608cb22921058cd1f7007dbe11637853529db7a94501e4abe857c9",
+      "sealed_date": "2026-09-18T20:08:31.321Z"
+    },
+    {
+      "id": "zs-078",
+      "title": "Lion Heart",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "b56d3287f3a23c03ad857cb839521b0e648dd53521cd7065a29770e2c7dc5be9",
+      "sealed_date": "2026-09-18T20:08:44.377Z"
+    },
+    {
+      "id": "zs-079",
+      "title": "Humble Is Jah Way",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "7d5619b45c073fc06357aedc4fafa2d735115fafacc7c3f031e711301522b31e",
+      "sealed_date": "2026-09-18T20:08:57.138Z"
+    },
+    {
+      "id": "zs-080",
+      "title": "Zion Drumbeat",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "7622f8ce0e3bd62e05520b98ce1c1a274f4d562ea857b9952bec41be0398471f",
+      "sealed_date": "2026-09-18T20:09:08.621Z"
+    },
+    {
+      "id": "zs-081",
+      "title": "Me No Less",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "e1deb33b82d23bab8f75935784cc174be66c6ba8e4d2bd31bf82ebd12d849328",
+      "sealed_date": "2026-09-18T20:09:18.737Z"
+    },
+    {
+      "id": "zs-082",
+      "title": "Presence",
+      "genre": [
+        "reggae"
+      ],
+      "sha256": "b4813aac6e62d90aba940815fff64ec1f56d207d24469d66ecfbe434df45eafc",
+      "sealed_date": "2026-09-18T20:09:29.517Z"
+    }
+  ]
+}
