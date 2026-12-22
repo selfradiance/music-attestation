@@ -1,0 +1,130 @@
+[
+  {
+    "artist": "Zion Skank",
+    "channel": "Zion Skank Groove",
+    "title": "Reggae Psychedelic Blues",
+    "genre": [
+      "reggae",
+      "blues"
+    ],
+    "instrumental": true,
+    "sound": "Long bends and dub echo",
+    "duration_seconds": 2347,
+    "youtube_url": "https://www.youtube.com/watch?v=3B7AA3-KhEI",
+    "release_date": "2026-12-20",
+    "chapters": [
+      {
+        "title": "Bend the Room",
+        "start_seconds": 0,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=0s"
+      },
+      {
+        "title": "Gold in the Wires",
+        "start_seconds": 205,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=205s"
+      },
+      {
+        "title": "Velvet Current",
+        "start_seconds": 373,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=373s"
+      },
+      {
+        "title": "Bend the Room (After Hours)",
+        "start_seconds": 555,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=555s"
+      },
+      {
+        "title": "The Glass Staircase",
+        "start_seconds": 770,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=770s"
+      },
+      {
+        "title": "Velvet Current (Blue Velvet Mix)",
+        "start_seconds": 979,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=979s"
+      },
+      {
+        "title": "Gold in the Wires (Amber Glow)",
+        "start_seconds": 1144,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1144s"
+      },
+      {
+        "title": "Three Notes Past Midnight",
+        "start_seconds": 1307,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1307s"
+      },
+      {
+        "title": "Slow Burn Circuit (Low Voltage)",
+        "start_seconds": 1520,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1520s"
+      },
+      {
+        "title": "The Glass Staircase (Downstairs Mix)",
+        "start_seconds": 1719,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1719s"
+      },
+      {
+        "title": "Three Notes Past Midnight (Last Call)",
+        "start_seconds": 1910,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=1910s"
+      },
+      {
+        "title": "Slow Burn Circuit",
+        "start_seconds": 2129,
+        "url": "https://www.youtube.com/watch?v=3B7AA3-KhEI&t=2129s"
+      }
+    ]
+  },
+  {
+    "artist": "Zion Skank",
+    "channel": "Zion Skank Groove",
+    "title": "Reggae Delta Blues",
+    "genre": [
+      "reggae",
+      "blues"
+    ],
+    "instrumental": true,
+    "sound": "Acoustic slide and harmonica",
+    "duration_seconds": 3698,
+    "youtube_url": "https://www.youtube.com/watch?v=SSf6wfFMdXM"
+  },
+  {
+    "artist": "Zion Skank",
+    "channel": "Zion Skank Groove",
+    "title": "Reggae Hard Blues",
+    "genre": [
+      "reggae",
+      "blues"
+    ],
+    "instrumental": true,
+    "sound": "Gritty electric leads",
+    "duration_seconds": 1926,
+    "youtube_url": "https://www.youtube.com/watch?v=gCxukt6lnSY"
+  },
+  {
+    "artist": "Zion Skank",
+    "channel": "Zion Skank Groove",
+    "title": "Reggae Deep Blues",
+    "genre": [
+      "reggae",
+      "blues"
+    ],
+    "instrumental": true,
+    "sound": "Soulful guitar and Hammond organ",
+    "duration_seconds": 3714,
+    "youtube_url": "https://www.youtube.com/watch?v=m4QwB6HrzD4"
+  },
+  {
+    "artist": "Zion Skank",
+    "channel": "Zion Skank Groove",
+    "title": "Reggae Electric Blues",
+    "genre": [
+      "reggae",
+      "blues"
+    ],
+    "instrumental": true,
+    "sound": "Swampy slide and tape delay",
+    "duration_seconds": 1971,
+    "youtube_url": "https://www.youtube.com/watch?v=OTxlwDc1lf0"
+  }
+]
